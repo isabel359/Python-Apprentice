@@ -10,15 +10,27 @@ turtle.setup(600,600,0,0)               # Set the size of the window
 tina = turtle.Turtle()                  # Create a turtle named tina
 
 tina.shape('turtle')                    # Set the shape of the turtle to a turtle
-tina.speed(2)                           # Make the turtle move as fast, but not too fast. 
+tina.speed(0)                           # Make the turtle move as fast, but not too fast. 
 
 colors = [ 'red', 'blue', 'black', 'orange']    # define a list of colors
 
 for color in colors:                            # loop through the colors
+    tina.color(color)
+    tina.forward(100)
+    tina.left(90)
+    
+    
     ... # Your code here
 
 # 2) Make another square, but put the colors in reverse order, using a negative index. 
 
 ... # Your code here
+
+print
+for color in colors [-1]:
+    tina.color(color)
+    tina.forward(100)
+    tina.left(90)
+
 
 turtle.exitonclick()                     # Close the window when we click on it

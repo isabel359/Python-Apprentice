@@ -33,24 +33,24 @@ t.width(2)
 
 t.speed(0) 
 
-for i in range(25):
+for i in range(55):
     t.pencolor(getRandomColor())
 
     t.fillcolor(getRandomColor()) 
    
     t.begin_fill()
 
-    t.forward(64) 
+    t.forward(55) 
 
-    t.left(40) 
-
-    t.forward(flameSize) 
-
-    t.right(170) 
+    t.left(12) 
 
     t.forward(flameSize) 
 
-    t.right(62) 
+    t.right(23) 
+
+    t.forward(flameSize) 
+
+    t.right(18) 
 
     t.forward(baseSize) 
 
